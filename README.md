@@ -1,12 +1,12 @@
-# clause-calculation-examples
+# trade-clause-cost-quickcalc
 
-> Clause Calculation Examples — an Agent skill package compliant with the `SKILL.md` specification.
+> Export Clause Cost Quickcalc — an Agent skill package compliant with the `SKILL.md` specification.
 
-Clause Calculation Examples for export negotiation clause checking and total-cost calculation
+Turn export clauses such as a two-year warranty or sixty-day payment term into cost and cash tie-up figures: paste the quote and clause text to get a checkable calculation table and review notes.
 
 ## What this skill does
 
-Clause Calculation Examples for export negotiation clause checking and total-cost calculation
+Turn export clauses such as a two-year warranty or sixty-day payment term into cost and cash tie-up figures: paste the quote and clause text to get a checkable calculation table and review notes.
 
 ## Usage
 
